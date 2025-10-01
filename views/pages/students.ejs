@@ -1,0 +1,17 @@
+<%- include("../partials/header") %>
+  <h2 class="mb-4 text-center">Student List</h2>
+  <div class="row">
+    <% students.forEach(student => { %>
+      <div class="col-md-6 mb-4">
+        <div class="card shadow-lg">
+          <div class="card-body">
+            <h5 class="card-title"><%= student.name %></h5>
+            <p><strong>Roll No:</strong> <%= student.rollNo %></p>
+            <p><strong>Course:</strong> <%= student.course %></p>
+            <p><strong>Batch:</strong> <%= student.batch %></p>
+          </div>
+        </div>
+      </div>
+    <% }) %>
+  </div>
+<%- include("../partials/footer") %>
